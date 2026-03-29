@@ -1,0 +1,30 @@
+# Time Series Analysis & Forecasting — Requirements
+# Install with: pip install -r requirements.txt
+
+# Core data science
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Statistical time series
+statsmodels>=0.14.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+
+# Deep learning (choose one or both)
+tensorflow>=2.13.0        # or tensorflow-cpu for CPU-only
+# torch>=2.0.0            # PyTorch alternative
+
+# Optional: data acquisition
+yfinance>=0.2.0           # For stock data project
+
+# Optional: additional utilities
+pmdarima>=2.0.0           # Auto-ARIMA
+prophet>=1.1.0            # Facebook Prophet
